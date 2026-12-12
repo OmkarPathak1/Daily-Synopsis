@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/daily_synopsis.py
+!/requirements-daily-synopsis.txt
+!/DAILY_SYNOPSIS_BUILD.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/build.yml
